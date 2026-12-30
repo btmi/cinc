@@ -1,0 +1,958 @@
+{
+  "cinc": "DEABNJ@DEABNJ",
+  "lastUpdate": "2026-12-29T05:49:36Z",
+  "rules": [
+    {
+      "alpha2": "AD",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "AZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BB",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BD",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BJ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "BZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CD",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CV",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CX",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "CZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "DE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "DJ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "DK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "DM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "DO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "DZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "EC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "EE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "EG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "EH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ER",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ES",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ET",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "FI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "FJ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "FK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "FM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "FO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "FR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GB",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GD",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GP",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GQ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "GY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "HK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "HN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "HR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "HT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "HU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ID",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IQ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "IT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "JE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "JM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "JO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "JP",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KP",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "KZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LB",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LV",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "LY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MD",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ME",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ML",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MP",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MQ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MV",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MX",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "MZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NP",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "NZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "OM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "PY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "QA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "RE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "RO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "RS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "RU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "RW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SB",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SD",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ST",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SV",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "SZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TD",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TH",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TJ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TL",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TO",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TR",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TV",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TW",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "TZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "UA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "UG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "US",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "UY",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "UZ",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "VA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "VC",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "VE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "VG",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "VI",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "VN",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "VU",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "WF",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "WS",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "XK",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "YE",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "YT",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ZA",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ZM",
+      "authID": "DEABNJ"
+    },
+    {
+      "alpha2": "ZW",
+      "authID": "DEABNJ"
+    }
+  ]
+}
