@@ -1,13 +1,13 @@
 {
   "id": "EESCRM",
-  "name": "Scoremusic",
+  "name": "Scoremusic OÜ",
   "domain": "https://scoremusic.eu/",
-  "address1": null,
+  "address1": "Uue Maailma 24-5",
   "address2": "",
   "address3": null,
-  "city": null,
+  "city": "Tallinn",
   "state": null,
-  "postCode": null,
+  "postCode": "10131",
   "country": "EE",
-  "lastUpdate": "2026-09-23T04:51:40Z"
+  "lastUpdate": "2026-12-30T03:04:35Z"
 }
